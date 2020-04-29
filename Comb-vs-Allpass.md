@@ -66,3 +66,7 @@ float process(float input) {
 }
 
 ```
+
+Interesting link:
+https://www.uaudio.com/blog/allpass-filters/
+This page has a block diagram of Keith Barr's reverb architecture that seems to be entirely made of allpasses and delays: http://blog.reverberate.ca/post/faust-reverb/
