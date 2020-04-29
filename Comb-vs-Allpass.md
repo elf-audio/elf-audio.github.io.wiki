@@ -2,7 +2,8 @@ Disclaimer - these are just notes to self, not to be trusted probably.
 
 A comb filter is just a delay with feedback, but 100% wet, 0% dry. It has a frequency response that looks like a comb. Here's an example based on the comb filter in freeverb. This example has a basic low pass filter in its feedback to dampen it, but a comb filter doesn't necessarily need that.
 
-`
+```
+
 // this is the delay
 vector<float> buff;
 
@@ -31,11 +32,13 @@ float process(float input) {
 	pos %= buff.size();
 	return output;
 }
-`
+
+```
 
 An allpass filter has feed-forward too (i.e. wet signal) but feed forward and feedback coefficients are of opposite sign - so if feedback is positive, then feedforward would be negative. (can be the other way round, don't need to be the same magnitude). It has a flat frequency response, but non-flat phase response. Code, based on freeverb again.
 
-`
+```
+
 // delay line
 vector<float> buff;
 
@@ -61,4 +64,5 @@ float process(float input) {
 
 	return output;
 }
-`
+
+```
