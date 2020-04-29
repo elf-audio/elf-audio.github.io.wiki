@@ -76,4 +76,4 @@ This page has a block diagram of Keith Barr's reverb architecture that seems to 
 
 This page is also interesting with regards to Keith Barr's reverb: https://valhalladsp.com/2010/08/25/rip-keith-barr/
 
-Mentions that modulating the allpasses makes it more interesting.
+Mentions that modulating the allpasses makes it more interesting. Could modulate with a sine wave that is changing frequency all the time like simplex noise, to make it less cyclical.
