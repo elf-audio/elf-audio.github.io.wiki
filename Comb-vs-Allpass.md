@@ -35,7 +35,7 @@ float process(float input) {
 
 ```
 
-An allpass filter has feed-forward too (i.e. wet signal) but feed forward and feedback coefficients are of opposite sign - so if feedback is positive, then feedforward would be negative. (can be the other way round, don't need to be the same magnitude). It has a flat frequency response, but non-flat phase response. Code, based on freeverb again.
+An allpass filter has feed-forward too (i.e. wet signal) but feed forward and feedback coefficients are of opposite sign - so if feedback is positive, then feedforward would be negative. (can be the other way round). It has a flat frequency response, but non-flat phase response (unless the feedback and forward coeffs have different magnitudes as below, I *think*). Code, based on freeverb again. (note coeffs are different - feedforward is -1 and feedback is 0.5, so maybe the frequency response isn't flat).
 
 ```
 
