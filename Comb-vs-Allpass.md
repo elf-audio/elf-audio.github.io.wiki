@@ -75,3 +75,5 @@ https://www.uaudio.com/blog/allpass-filters/
 This page has a block diagram of Keith Barr's reverb architecture that seems to be entirely made of allpasses and delays: http://blog.reverberate.ca/post/faust-reverb/
 
 This page is also interesting with regards to Keith Barr's reverb: https://valhalladsp.com/2010/08/25/rip-keith-barr/
+
+Mentions that modulating the allpasses makes it more interesting.
