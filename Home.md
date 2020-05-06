@@ -7,3 +7,5 @@ Welcome to the elf-audio.github.io wiki!
 [[Physical Modelling]]
 
 [[Disk Streaming]]
+
+[[Circuit Modelling]]
