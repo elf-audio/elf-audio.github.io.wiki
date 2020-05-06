@@ -1,0 +1,1 @@
+https://www.ntnu.edu/documents/1001201110/0/DAFx-2015-jos-keynote2part2.pdf/
